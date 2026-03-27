@@ -1,0 +1,56 @@
+/* Селектор тегу — стилізуємо весь body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Використання Flexbox для шапки (центрування) */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: #2c3e50;
+    color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Селектор класу (якщо додаси class="container" в HTML) */
+main {
+    max-width: 800px;
+    margin: 0 auto; /* Центрування блоку */
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Селектор тегу h2 та псевдоклас */
+h2 {
+    color: #2980b9;
+    border-bottom: 2px solid #2980b9;
+    padding-bottom: 5px;
+}
+
+/* Стилізація списків */
+ul {
+    list-style-type: square;
+}
+
+/* Псевдоклас :hover — зміна кольору при наведенні */
+li:hover {
+    color: #e67e22;
+    transition: 0.3s;
+}
+
+/* Приклад використання Flexbox для секції інтересів */
+.interests-grid {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+}
