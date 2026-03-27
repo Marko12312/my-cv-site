@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Резюме — Лабораторна робота 2</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
@@ -46,6 +47,28 @@
     <footer>
         <p>&copy; 2026 Всі права захищені. Лабораторна робота №2.</p>
     </footer>
+
+    <button id="theme-toggle">Змінити тему</button>
+
+<section id="comments-section">
+    <h2>Відгуки роботодавців</h2>
+    <div id="comments-container">Завантаження...</div>
+</section>
+
+<div id="contact-modal" class="modal" style="display:none;">
+    <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <form id="feedback-form" action="https://formspree.io/f/mdapaojp" method="POST">
+            <input type="text" name="name" placeholder="Ім'я" required>
+            <input type="email" name="email" placeholder="Email" required>
+            <input type="tel" name="phone" placeholder="Номер телефону" required>
+            <textarea name="message" placeholder="Ваше повідомлення"></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
 
 </body>
 </html>
